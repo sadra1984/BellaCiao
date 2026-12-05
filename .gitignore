@@ -1,0 +1,18 @@
+# Godot generated files
+.godot/
+*.translation
+/android/
+
+# .NET / C# build files
+[Bb]in/
+[Oo]bj/
+.vs/
+
+# User-specific files
+*.user
+*.suo
+*.userprefs
+*.sln.docstates
+
+# Mono crash reports
+mono_crash.*

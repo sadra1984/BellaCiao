@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://sb46rxo6t76f"]
+
+[ext_resource type="Script" uid="uid://gaf2at58xp6g" path="res://scripts/Main.cs" id="1_o5qli"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_sgp6g"]
+size = Vector2(20, 20)
+
+[node name="Main" type="Node3D" unique_id=1845358157]
+script = ExtResource("1_o5qli")
+
+[node name="Ground" type="MeshInstance3D" parent="." unique_id=192702591]
+mesh = SubResource("PlaneMesh_sgp6g")
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=351537385]
+transform = Transform3D(0.8660254, 0.35355338, -0.35355338, 0, 0.70710677, 0.70710677, 0.5, -0.6123724, 0.6123724, 0, 0, 0)
+
+[node name="MainCamera" type="Camera3D" parent="." unique_id=2092512164]
+transform = Transform3D(1, 0, 0, 0, 0.8290376, 0.5591929, 0, -0.5591929, 0.8290376, 0, 8, 12)
