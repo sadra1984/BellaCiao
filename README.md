@@ -16,6 +16,13 @@ Support the development of BELLA CIAO with a voluntary Bitcoin contribution.
 bc1q0j0xdx0hydxcd042nceumffg8v4k482ph8xaye?message=Bella%20Ciao%20Development%20Support.
 ```
 
+<p align="center">
+  <img src="assets/support/bitcoin-qr.png"
+       alt="Scan to support BellaCiao with Bitcoin"
+       width="240">
+</p>
+
+
 **Every contribution is appreciated.**
 
 [Explore the development progress](https://github.com/sadra1984/BellaCiao)
