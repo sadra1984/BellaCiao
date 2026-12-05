@@ -1,5 +1,30 @@
 # BELLA CIAO — THE LAST SCREENING
 
+<div align="center">
+
+## ❤️ SUPPORT BELLA CIAO
+
+**Help an independent developer bring this mystery thriller to life.**
+
+Support the development of BELLA CIAO with a voluntary Bitcoin contribution.
+
+### BITCOIN (BTC)
+
+**Network: Bitcoin Mainnet · On-chain**
+
+```text
+bc1q0j0xdx0hydxcd042nceumffg8v4k482ph8xaye?message=Bella%20Ciao%20Development%20Support.
+```
+
+**Every contribution is appreciated.**
+
+[Explore the development progress](https://github.com/sadra1984/BellaCiao)
+
+</div>
+
+---
+
+
 **An independent first-person mystery thriller in early development.**
 
 Created by **Sadra Bayati**.
@@ -81,35 +106,3 @@ Independent Game Developer
 ---
 
 *BELLA CIAO is an ongoing independent project. This repository currently contains an early technical foundation, not a finished game or a playable public demo.*
-
-## Support BELLA CIAO
-
-BELLA CIAO is an independent game project created by Sadra Bayati.
-
-I'm developing this game independently, with the ambition of creating a memorable first-person mystery thriller.
-
-Making a game as an independent developer takes time, effort, and resources. Your support can help me continue development and cover related production costs.
-
-### Support the Project
-
-There is no fixed fundraising target and no minimum contribution.
-
-Every contribution, regardless of its size, is appreciated.
-
-**Bitcoin (BTC) — Bitcoin Mainnet (On-chain)**
-
-`bitcoin:bc1q0j0xdx0hydxcd042nceumffg8v4k482ph8xaye?message=Bella%20Ciao%20Development%20Support.`
-
-Please make sure you are sending BTC through the Bitcoin network, not USDT, other tokens, or Lightning.
-
-### Transparency
-
-- Contributions are voluntary.
-- This is not an investment or a financial product.
-- Contributions do not provide ownership of the game or guarantee financial returns.
-- Development progress will be shared through this repository.
-- The project is currently in early development. A finished game or playable public demo is not yet available.
-
-Thank you for supporting independent game development.
-
-**Created by Sadra Bayati**
