@@ -12,18 +12,20 @@ Support the development of BELLA CIAO with a voluntary Bitcoin contribution.
 
 **Network: Bitcoin Mainnet · On-chain**
 
-```text
-bc1q0j0xdx0hydxcd042nceumffg8v4k482ph8xaye?message=Bella%20Ciao%20Development%20Support.
-```
-
 <p align="center">
   <img src="assets/support/bitcoin-qr.png"
        alt="Scan to support BellaCiao with Bitcoin"
-       width="240">
+       width="220">
 </p>
 
 
-**Every contribution is appreciated.**
+**Copy Bitcoin Address:**
+
+```text
+bc1q0j0xdx0hydxcd042nceumffg8v4k482ph8xaye
+```
+
+**Any amount is welcome. Every contribution is voluntary.**
 
 [Explore the development progress](https://github.com/sadra1984/BellaCiao)
 
