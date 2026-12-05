@@ -1,18 +1,27 @@
 [gd_scene format=3 uid="uid://sb46rxo6t76f"]
 
 [ext_resource type="Script" uid="uid://gaf2at58xp6g" path="res://scripts/Main.cs" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://0b8q1siy3gyx" path="res://scenes/player.tscn" id="2_0wfyh"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_sgp6g"]
 size = Vector2(20, 20)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_c5vr1"]
+size = Vector3(20, 0.2, 20)
 
 [node name="Main" type="Node3D" unique_id=1845358157]
 script = ExtResource("1_o5qli")
 
 [node name="Ground" type="MeshInstance3D" parent="." unique_id=192702591]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
 mesh = SubResource("PlaneMesh_sgp6g")
 
-[node name="Sun" type="DirectionalLight3D" parent="." unique_id=351537385]
-transform = Transform3D(0.8660254, 0.35355338, -0.35355338, 0, 0.70710677, 0.70710677, 0.5, -0.6123724, 0.6123724, 0, 0, 0)
+[node name="GroundBody" type="StaticBody3D" parent="." unique_id=1018655818]
 
-[node name="MainCamera" type="Camera3D" parent="." unique_id=2092512164]
-transform = Transform3D(1, 0, 0, 0, 0.8290376, 0.5591929, 0, -0.5591929, 0.8290376, 0, 8, 12)
+[node name="CollisionShape3D" type="CollisionShape3D" parent="GroundBody" unique_id=709080251]
+shape = SubResource("BoxShape3D_c5vr1")
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=351537385]
+transform = Transform3D(0.8660254, 0.3535534, -0.3535534, 0, 0.7071068, 0.7071068, 0.5, -0.61237246, 0.61237246, 0, 0, 0)
+
+[node name="Player" parent="." unique_id=612717165 instance=ExtResource("2_0wfyh")]
